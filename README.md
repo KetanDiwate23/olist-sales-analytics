@@ -12,7 +12,7 @@
 1. **Scale:** R$ 13.5M revenue from 98,199 orders and 94,983 unique customers (Sep 2016 to Sep 2018). Average order value is R$ 137.
 2. **Growth:** Jan-Aug 2018 revenue was R$ 7.3M versus R$ 3.1M in Jan-Aug 2017, a growth of 138% year over year.
 3. **Black Friday:** the best day was 24 Nov 2017 with R$ 153K. November 2017 revenue was 52% higher than October 2017.
-4. **Top categories:** health beauty (9%), watches gifts (9%), bed bath table (8%), sports leisure (7%), computers accessories (7%). Together the top 5 of 72 categories make up 40% of revenue.
+4. **Top categories:** health beauty (9%), watches gifts (9%), bed bath table (8%), sports leisure (7%), computers accessories (7%). Together the top 5 of 74 categories make up 40% of revenue.
 5. **Geography:** SP alone brings 38% of revenue; the top 3 states (SP, RJ, MG) bring 63%.
 6. **Delivery:** 93.2% of 96,476 delivered orders arrived on time. The average delivery takes 12.6 days, and late orders arrive 10.6 days after the promised date on average.
 7. **Late delivery hurts reviews:** late orders average 2.27 stars versus 4.29 for on-time orders, and 54% of late orders get a 1-star review versus 7% of on-time ones.
@@ -65,7 +65,7 @@ python src/run_sql.py        # SQL analysis
 
 ## What I did
 - **Data preparation (Python, pandas):** parsed dates in two formats, collapsed multiple reviews and
-  payments to one row per order, translated 72 category names to English, calculated delivery time and
+  payments to one row per order, translated category names to English, calculated delivery time and
   delay, and ran data quality checks.
 - **SQL (SQLite):** window functions (`LAG`, `RANK`, running `SUM`), CTEs, `CASE` buckets and joins across
   the star schema.
